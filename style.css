@@ -209,4 +209,77 @@ header {
         height: 220px;
     }
 
+/* Section Titles */
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.section-title span {
+    color: #38bdf8;
+}
+
+
+/* About Section */
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #cbd5e1;
+}
+
+.about-content p {
+    margin-bottom: 20px;
+}
+
+
+/* Education Section */
+
+.education-card {
+    background: #111a2e;
+    border-left: 4px solid #0284c7;
+    padding: 30px;
+    max-width: 700px;
+    margin: auto;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(56, 189, 248, 0.15);
+}
+
+.education-card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.education-card p {
+    color: #cbd5e1;
+    margin-bottom: 12px;
+}
+
+.education-card span {
+    color: #94a3b8;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 700px) {
+
+    .section-title {
+        font-size: 27px;
+    }
+
+    .education-card {
+        padding: 22px;
+    }
+
+}
+
 }
