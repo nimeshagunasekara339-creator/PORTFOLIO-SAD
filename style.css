@@ -199,5 +199,34 @@ header {
     color: #94a3b8;
 }
 
+/* Skills Section */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
 
+.skill-box {
+    background: #111a2e;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.skill-box h3 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-list span {
+    background: #252b43;
+    padding: 9px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+}
 }
