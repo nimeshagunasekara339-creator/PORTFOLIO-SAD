@@ -155,64 +155,7 @@ header {
 }
 
 
-/* Responsive Design */
-
-@media (max-width: 900px) {
-
-    .navbar {
-        padding: 20px 5%;
-    }
-
-    section {
-        padding: 70px 7%;
-    }
-
-    .hero {
-        flex-direction: column-reverse;
-        text-align: center;
-        padding-top: 60px;
-    }
-}
-
-@media (max-width: 700px) {
-
-    .menu-toggle {
-        display: block;
-    }
-
-    .nav-links {
-        display: none;
-        flex-direction: column;
-        position: absolute;
-        top: 70px;
-        left: 0;
-        width: 100%;
-        background: #111a2e;
-        padding: 25px;
-        text-align: center;
-    }
-
-    .nav-links.active {
-        display: flex;
-    }
-
-    .hero h1 {
-        font-size: 32px;
-    }
-
-    .hero h2 {
-        font-size: 19px;
-    }
-
-    .hero-image img {
-        width: 220px;
-        height: 220px;
-    }
-
-
-
 /* Section Titles */
-
 .section-title {
     text-align: center;
     font-size: 32px;
@@ -225,7 +168,6 @@ header {
 
 
 /* About Section */
-
 .about-content {
     max-width: 850px;
     margin: auto;
@@ -239,7 +181,6 @@ header {
 
 
 /* Education Section */
-
 .education-card {
     background: #111a2e;
     border-left: 4px solid #0284c7;
@@ -256,17 +197,6 @@ header {
 
 .education-card span {
     color: #94a3b8;
-}
-
-
-/* Responsive Design */
-
-@media (max-width: 700px) {
-
-    .section-title {
-        font-size: 27px;
-    }
-
 }
 
 
