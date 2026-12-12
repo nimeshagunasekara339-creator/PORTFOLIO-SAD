@@ -336,7 +336,7 @@ header {
 }
 
 
-* Contact Section */
+/* Contact Section */
 .contact-content {
     text-align: center;
     background: #111a2e;
@@ -357,17 +357,6 @@ header {
 
 .contact-content a:hover {
     text-decoration: underline;
-}
-/* Contact Section Center Alignment */
-.contact-content {
-    width: 100%;
-    text-align: center;
-    margin: 30px auto 0;
-}
-
-.contact-content p {
-    margin-bottom: 20px;
-    text-align: center;
 }
 
 
@@ -447,4 +436,3 @@ footer {
     }
 }
 
-}
