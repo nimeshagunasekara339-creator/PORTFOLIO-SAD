@@ -325,4 +325,126 @@ header {
     margin-top: auto;
 }
 
+/* CV Section */
+#cv {
+    text-align: center;
+}
+
+#cv p {
+    margin-bottom: 20px;
+    color: #cbd5e1;
+}
+
+
+* Contact Section */
+.contact-content {
+    text-align: center;
+    background: #111a2e;
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.contact-content p {
+    margin: 15px 0;
+}
+
+.contact-content a {
+    color: #38bdf8;
+    overflow-wrap: anywhere;
+}
+
+.contact-content a:hover {
+    text-decoration: underline;
+}
+/* Contact Section Center Alignment */
+.contact-content {
+    width: 100%;
+    text-align: center;
+    margin: 30px auto 0;
+}
+
+.contact-content p {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+/* Footer */
+footer {
+    background: #111a2e;
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+}
+
+
+/* Responsive Design */
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 20px 5%;
+    }
+
+    section {
+        padding: 70px 7%;
+    }
+
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 60px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #111a2e;
+        padding: 25px;
+        text-align: center;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .hero-image img {
+        width: 220px;
+        height: 220px;
+    }
+
+    .skills-container,
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
+}
+
 }
